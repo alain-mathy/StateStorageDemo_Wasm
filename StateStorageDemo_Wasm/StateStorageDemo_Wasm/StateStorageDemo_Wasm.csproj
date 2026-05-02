@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
+	  <RootNamespace>StateStorageDemo_Wasm</RootNamespace>
+	  <AssemblyName>StateStorageDemo_Wasm</AssemblyName>
+	  <UseRazorSourceGenerator>true</UseRazorSourceGenerator>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StateStorageDemo_Wasm.Client\StateStorageDemo_Wasm.Client.csproj" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.6" />
+    <PackageReference Include="StateStorage" Version="1.0.7" />
+  </ItemGroup>
+	<ItemGroup>
+		<RazorComponent Include="Components\**\*.razor" />
+	</ItemGroup>
+</Project>

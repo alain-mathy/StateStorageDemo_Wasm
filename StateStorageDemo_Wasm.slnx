@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StateStorageDemo_Wasm/StateStorageDemo_Wasm.Client/StateStorageDemo_Wasm.Client.csproj" />
+  <Project Path="StateStorageDemo_Wasm/StateStorageDemo_Wasm/StateStorageDemo_Wasm.csproj" />
+</Solution>
